@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="以ピエタ單人討伐炎王龍的實戰紀錄與原片時間，拆解 27 輪操蟲棍飛天螺旋斬、取色與增威。">
+<title>操蟲棍 × 炎王龍 ｜ ピエタ實戰拆解</title>
+<style>*{box-sizing:border-box}
+:root{--bg:#101516;--base:#182021;--raised:#212b2b;--text:#f4f4ed;--dim:#b7c3bf;--rule:#3b4848;--accent:#def587;--warm:#ffb878;--red:#ff8e88;--gap:clamp(1.25rem,3vw,3rem)}
+html{font:100%/1.7 Arial,"Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei","PingFang TC","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI",Meiryo,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.32;text-wrap:balance}
+h1{font-size:clamp(1.95rem,4.15vw,3.75rem);letter-spacing:.018em}
+h1 span{color:var(--accent);font-weight:400}
+h2{font-size:clamp(1.42rem,2.2vw,2rem)}
+h3{font-size:1.2rem}
+p{color:var(--dim)}
+strong,.caption strong{color:var(--text)}
+a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px}
+button{padding:0;border:0;border-radius:0;background:none;text-align:left}
+button:disabled{opacity:.45;cursor:default}
+a:hover,button:enabled:hover,summary:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #ffcb83;outline-offset:3px;position:relative;z-index:1}
+::selection{background:#def587;color:#111918}
+.wrap{width:min(87rem,92%);margin-inline:auto}
+.line,header,nav,footer,.lead,.heading,figcaption,.arrows,#filters,.legend{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem}
+header,footer{border-bottom:1px solid var(--rule);padding-block:.55rem;font-size:.93rem}
+.identity{font-weight:700;display:flex;gap:.6rem;align-items:center;letter-spacing:.07em}
+.identity i,.legend i,.swatches i{display:inline-block;width:.68rem;height:.68rem;background:var(--accent);transform:rotate(45deg)}
+.identity i{margin-inline:.35rem .66rem;box-shadow:-.45rem .45rem var(--red),.45rem -.45rem var(--warm);border:1px solid var(--bg)}
+.identity span,footer,nav{color:var(--dim)}
+nav{gap:0 clamp(.8rem,2vw,2rem)}
+.lead{padding-top:clamp(1.65rem,3vw,3rem);align-items:end}
+.eyebrow{font-size:.88rem;letter-spacing:.1em;font-weight:700;color:var(--accent);margin-bottom:.4rem}
+.result{text-align:right;color:var(--dim);font-size:.92rem}
+.result a{color:var(--text);font-size:clamp(1.55rem,2.25vw,2.2rem);font-weight:700;line-height:1.2}
+.result span{font-size:1.15rem;color:var(--accent)}
+.finding{font-size:clamp(1rem,1.45vw,1.2rem);margin:.7rem 0 1.7rem;color:#d7ddda}
+.finding strong,.eyebrow,.inner,.textlink,.time{color:var(--accent)}
+section{scroll-margin-block-start:1.25rem}
+section+section{margin-top:clamp(2.75rem,5vw,5rem);border-top:1px solid var(--rule);padding-top:2rem}
+.visual{min-width:0}
+.play{color:#121911;background:var(--accent);font-weight:700;padding:.55rem 1.05rem}
+.play:hover{background:#f2ffbf;color:#121911}
+.line .eyebrow{margin:0}
+.arrows{gap:.3rem}
+.arrows button,#close,.small{min-width:44px;border:1px solid #60716e;font-weight:600}
+.arrows button{font-size:1.3rem}
+.arrows button:enabled:hover,#close:hover,.small:hover,#filters button:hover{border-color:var(--accent)}
+.analysis h2{font-size:clamp(1.38rem,1.85vw,1.74rem);margin:.8rem 0 .6rem}
+.subline,#shown{font-size:.92rem;color:var(--dim)}
+.subline{margin:1.1rem 0 .45rem}
+.step{display:flex;align-items:stretch;background:var(--base);border-bottom:1px solid var(--bg)}
+.step button{flex:1;justify-content:start;padding:.55rem .85rem;border-left:3px solid transparent;gap:1rem;min-height:48px}
+.step button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#2b3828;font-weight:700}
+.step button:hover,.topic:hover,.step a:hover{background:var(--raised)}
+.step time,.topic time{font-size:.92rem;font-weight:400;color:var(--dim);min-width:4rem}
+.step a{width:3rem;border-left:1px solid #364442;color:var(--accent);font-size:1rem}
+details{margin-top:1rem;border-left:2px solid var(--warm);padding:.35rem .9rem;background:#242421}
+details p{padding:.45rem 0 .65rem}
+summary{cursor:pointer;padding-block:.5rem;font-weight:700;min-height:44px;color:var(--warm)}
+.inner,.textlink,.time{font-weight:600}
+.inner{margin-top:.38rem}
+.inner:hover,.textlink:hover,.time:hover,nav a:hover,footer a:hover,.result a:hover{text-decoration:underline;text-underline-offset:.35rem}
+.heading{align-items:end;gap:1rem;margin-bottom:1.75rem}
+.heading p{max-width:38rem;flex-basis:47%;min-width:min(20rem,100%)}
+#chapters,.reading,#index{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+#chapters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.topic{display:flex;gap:.85rem;align-items:center;justify-content:start;background:var(--base);padding:.75rem 1rem;min-height:80px;border:1px solid transparent}
+.topic[aria-pressed=true]{border-color:var(--accent);background:#253125}
+.topic .ordinal{font-size:1.35rem;font-weight:700;color:var(--accent)}
+.topic time{display:block;font-size:.88rem}
+.reading{gap:var(--gap)}
+article h3{margin:1rem 0 .65rem}
+article p+p,.compare p{margin-top:.75rem}
+.legend{justify-content:start;gap:1.5rem;margin-top:.6rem}
+.legend i{margin:0 .6rem 0 .2rem}
+.legend span:first-child i,.swatches .c1{background:var(--red)}
+.legend span:nth-child(2) i,.swatches .c2{background:var(--text)}
+.legend span:last-child i,.swatches .c3{background:var(--warm)}
+.compare{display:grid;grid-template-columns:minmax(20rem,1fr) minmax(20rem,1.45fr);gap:var(--gap);margin-top:2rem;padding-top:2rem;border-top:1px solid var(--rule)}
+.pair,.moveLine{display:flex;align-items:center;gap:.25rem .65rem;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:.25rem 0}
+.pair button{color:var(--dim);margin-left:auto}
+.pair button:hover{color:var(--accent)}
+.pair.change span{color:var(--warm)}
+.moveLine b{margin-right:auto}
+#distribution{display:flex;gap:3px}
+#distribution>div{padding:.7rem 0;text-align:center;font-weight:700;color:var(--bg)}
+#distribution>div:nth-child(1){background:var(--accent)}
+#distribution>div:nth-child(2){background:#bdd3ce}
+#distribution>div:nth-child(3){background:var(--warm)}
+.note{margin:1rem 0 1.4rem}
+#filters{justify-content:start;gap:.5rem}
+#filters button{border:1px solid #627572;padding:.25rem .9rem}
+#filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);font-weight:700;border-color:var(--accent)}
+#shown{margin:.9rem 0}
+#index{gap:0 var(--gap)}
+.record{display:flex;gap:.65rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:.65rem 0;border-top:1px solid var(--rule)}
+.ordinal{color:var(--dim);font-size:.9rem}
+.swatches{display:inline-flex;align-items:center;gap:.4rem;padding-inline:.2rem}
+.swatches i{background:none;border:1px solid #73817e;width:.6rem;height:.6rem}
+.swatches i.on{border:0}
+.record .state{font-size:.94rem;margin-right:auto}
+.small,#close{font-size:.92rem;padding:.25rem .8rem}
+#source{margin-bottom:3rem}
+#source .heading{margin-bottom:.5rem}
+footer{border-top:1px solid var(--rule);border-bottom:none;padding-block:1.4rem}
+dialog{border:1px solid #72827f;background:var(--bg);color:var(--text);padding:clamp(.8rem,1.8vw,1.6rem);width:min(92%,87rem);max-width:none;border-radius:0}
+dialog::backdrop{background:rgba(1,7,8,.87)}
+body:has(dialog[open]){overflow-y:hidden}
+.viewerBar{margin-bottom:1rem;background:var(--bg);position:sticky;top:0;z-index:2}
+.viewerBar h2{font-size:1.25rem}
+#viewBody>.line,#viewBody>p{margin-top:1rem}
+#viewBody .line p{flex:1;min-width:min(20rem,100%)}
+.three{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:1.1rem}
+.three h3{margin-bottom:.7rem;font-size:1.08rem}
+.three .time{margin-top:.5rem}
+@media(max-width:72rem){
+#chapters{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:56rem){
+.stage,.compare{display:block}
+.analysis{margin-top:1.65rem}
+.compare>div+div{margin-top:.9rem}
+#chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:41rem){
+.wrap{width:calc(100% - 2rem)}
+header{padding-top:1.1rem}
+nav{gap:.25rem .85rem}
+.result{display:flex;text-align:left;gap:.65rem;align-items:center;flex-wrap:wrap}
+.result a{font-size:1.25rem}
+.finding{margin:.25rem 0 1.3rem}
+.heading p{flex-basis:100%}
+.heading{margin-bottom:1.1rem}
+#chapters{gap:.45rem}
+.topic{padding:.6rem;gap:.5rem}
+.topic .ordinal{font-size:1rem}
+.compare,.reading{gap:1.2rem}
+.pair button{margin-left:0}
+#distribution>div{font-size:.94rem;padding:.7rem .15rem}
+.swatches{display:none}
+.record{gap:.4rem}
+dialog{width:96%}
+}
+@media(max-width:23rem){
+.wrap{width:calc(100% - 1rem)}
+nav{font-size:.875rem;gap:0 .55rem}
+#chapters{grid-template-columns:minmax(0,1fr)}
+.topic{min-height:56px;justify-content:space-between;padding:.5rem .8rem}
+.topic b{display:flex;flex:1;align-items:center;justify-content:space-between;gap:.5rem}
+.step button{padding:.5rem;gap:.45rem}
+.small{padding:.25rem .5rem}
+#distribution>div{font-size:.86rem}
+}
+
+.stage{display:grid;grid-template-columns:minmax(20rem,1.3fr) minmax(20rem,1fr);gap:var(--gap);align-items:start}
+.analysis h2{margin:.55rem 0 .7rem}
+.panel{background:var(--base);border-top:3px solid var(--accent);padding:clamp(1rem,2vw,1.8rem)}
+.panel h3{font-size:clamp(1.32rem,2.1vw,1.88rem);margin:.85rem 0 1.25rem}
+.panel .eyebrow{font-size:1rem}
+.panel p{color:#e5ebe7;margin-top:1.2rem}
+#state{font-size:.94rem;color:var(--dim)}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+#notice:not(:empty){margin-top:.8rem;color:var(--accent)}
+#detail{scroll-margin-top:1rem}
+#extracts,.states{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.sq{padding:.6rem .1rem;border:1px solid #576766;text-align:center;line-height:1.5;color:var(--dim)}
+.sq b{display:block;font-size:1.28rem}
+.sq small{font-size:.91rem}
+.sq.on,.mini.on{color:#151918;background:var(--fill);border-color:var(--fill)}
+.c1{--fill:var(--red)}
+.c2{--fill:var(--text)}
+.c3{--fill:var(--warm)}
+.miniGroup{display:flex;gap:.24rem;margin-left:auto}
+.mini{font-weight:700;line-height:1.8;text-align:center;background:#11191a;color:var(--dim);width:2.1rem;font-size:.9rem}
+.step button{min-width:0}
+.step time{flex-shrink:0}
+.step .name{flex:1}
+.step a{flex-shrink:0}
+.step button[aria-pressed=true]{background:#303d2b}
+#steps .step{border-bottom:2px solid var(--bg)}
+#steps .step button{min-height:54px}
+.practice{margin-top:.7rem}
+#viewBody .three{display:grid}
+#viewBody .three>div{padding:1.1rem;background:var(--base)}
+#viewBody .three .states{margin:1.2rem 0 .6rem}
+#viewBody .three h3{color:var(--accent)}
+#viewBody .three p{margin-bottom:.8rem}
+#viewBody .three a{min-height:44px}
+#viewBody .three .time{margin-top:.6rem}
+#viewBody .three small{font-size:.88rem}
+.example{background:var(--base);padding:.8rem 1rem;text-align:left;display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+.example b{font-size:1.04rem}
+.example .time{margin:0}
+#read .reading{align-items:start}
+@media(max-width:62rem){
+.stage{display:block}
+.analysis{margin-top:0}
+.visual{margin-top:1rem}
+}
+@media(max-width:41rem){
+.step button{padding:.5rem;gap:.5rem}
+.step a{width:2.75rem}
+.step time{font-size:.87rem;min-width:3.5rem}
+.mini{width:1.52rem;font-size:.82rem}
+.miniGroup{gap:.17rem}
+.panel{padding:1rem .8rem}
+}
+@media(max-width:23rem){
+.step button{gap:.35rem;padding-inline:.3rem}
+.mini{width:1.15rem}
+.step time{min-width:3.25rem;font-size:.82rem}
+.step .name{font-size:.92rem}
+.panel{padding:.9rem .5rem}
+}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+  <div class="identity"><i aria-hidden="true"></i>狩獵研究筆記<span>／</span>實戰拆解</div>
+  <nav aria-label="章節導覽"><a href="#study">實戰拆招</a><a href="#topics">12 段練習</a><a href="#rounds">27 輪索引</a><a href="#source">取樣說明</a></nav>
+</header>
+<main class="wrap">
+  <div class="lead">
+    <div>
+      <div class="eyebrow">魔物獵人 荒野《飛昇》OBT　／　單人 TA</div>
+      <h1>操蟲棍 <span>×</span> 炎王龍</h1>
+    </div>
+    <div class="result"><a href="https://www.youtube.com/watch?v=xkH4YMHOGxg&amp;t=417s" target="_blank" rel="noopener noreferrer" aria-label="播放 06:57 原片結算，任務時間 6 分 36 秒 45">06′36″45 <span>↗</span></a>
+    <div>ピエタ Pieta　／　任務時間</div></div>
+  </div>
+  <p class="finding">27 輪飛天螺旋斬前，都看得到<strong>強化急襲斬</strong>。看 3 秒後的精華，只有 <strong>6 輪</strong>亮齊三色。</p>
+  <noscript>互動圖表和索引需要開啟 JavaScript。也可以<a href="https://www.youtube.com/watch?v=xkH4YMHOGxg&amp;t=27s">從 00:27 觀看原片</a>。</noscript>
+  <section id="study" aria-labelledby="title">
+    <div class="stage">
+      <div class="analysis">
+        <div class="line">
+          <div id="number" class="eyebrow"></div>
+          <div class="arrows"><button id="back" aria-label="上一段">←</button><button id="forward" aria-label="下一段">→</button></div>
+        </div>
+        <h2 id="title" tabindex="-1"></h2>
+        <p id="summary"></p>
+        <div class="line subline"><span>選一列看解說</span><span>獵人的精華　／　原片</span></div>
+        <div id="steps"></div>
+        <a class="inner" href="#topics">選其他段落 ↓</a>
+      </div>
+      <div class="visual" id="detail">
+        <div class="panel" aria-live="polite" aria-atomic="true">
+          <div class="line"><span class="eyebrow" id="progress"></span><span id="state"></span></div>
+          <h3 id="caption"></h3>
+          <div id="extracts"></div>
+          <p id="observation"></p>
+          <div class="actions"><a class="play" id="watch" target="_blank" rel="noopener noreferrer"></a><button class="small" id="copy">複製這一步的網址</button></div>
+          <div id="notice" role="status"></div>
+        </div>
+        <details id="question"><summary id="prompt"></summary><p id="answer"></p></details>
+        <div class="line practice"><button id="prevStep" class="textlink">← 上一步</button><button id="nextStep" class="textlink">下一步 →</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="topics" aria-labelledby="topicTitle">
+    <div class="heading"><div><div class="eyebrow">01　／　看動作</div><h2 id="topicTitle">12 段拆招練習</h2></div>
+    <p>先練三色判讀，再看他怎麼因應距離、倒地與騎乘。選任一段，切換上方的精華圖表與解說。</p></div>
+    <div id="chapters"></div>
+  </section>
+  <section id="read" aria-labelledby="readTitle">
+    <div class="heading"><div><div class="eyebrow">02　／　看圖示</div><h2 id="readTitle">同一秒，分三處看</h2></div>
+    <p>播放原片時，自己念出「蟲帶什麼、身上有什麼、現在是哪一招」，再對照解說。</p></div>
+    <div class="reading">
+      <article><div id="exampleLeft" class="example"></div>
+        <h3>左上　看精華交到誰手上</h3>
+        <p>左側是獵蟲攜帶的精華，右側三個菱形才是獵人已取得的顏色。00:53.5 獵蟲帶了三份白色，獵人還沒亮燈。</p>
+        <div class="legend"><span><i></i>1 紅</span><span><i></i>2 白</span><span><i></i>3 橙</span></div>
+      </article>
+      <article><div id="exampleTitle" class="example"></div>
+        <h3>中央　認實際出的招</h3>
+        <p>「強化急襲斬り」是強化急襲斬。看右上時要小心，飛天翔突與飛天螺旋斬都是當下的選項。判讀用中央黃字。</p>
+        <button data-chapter="4" class="textlink">看保留三色的例子 ↑</button>
+      </article>
+      <article><div id="exampleBoost" class="example"></div>
+        <h3>下方　追增威的變化</h3>
+        <p>下方的存量和弧線要分開看。05:27 到 05:27.5，藍色少掉一格，弧線轉成橙色，中央仍顯示飛天螺旋斬。</p>
+        <button data-chapter="9" class="textlink">比較相差半秒的兩個狀態 ↑</button>
+      </article>
+    </div>
+    <div class="compare">
+      <div><h3>大車輪之後，接了哪一招？</h3>
+        <p>五次增威相殺大車輪，四次接獵蟲連斬。只有 <strong>02:40</strong> 這一組，後面看到集中轉翔突刺。</p>
+        <p>練習時先對照大車輪前的精華。開場三色已亮，倒地那次只剩白色。單憑招名無法確認相殺有沒有成功。</p>
+      </div>
+      <div id="wheel"></div>
+    </div>
+    <div class="compare">
+      <div><h3>升空後，先找落點</h3>
+        <p>半秒取樣中，空中迴避可辨認出 13 次，強化跳躍斬 2 次、一般跳躍斬 1 次。空中迴避後，還要再看精華和離目標的距離。</p>
+        <p>先從各招的時間點回放，再回到第 8、9 段，對照強化跳躍斬與空中集中轉翔突刺。</p>
+      </div>
+      <div id="air"></div>
+    </div>
+  </section>
+  <section id="rounds" aria-labelledby="roundTitle">
+    <div class="heading"><div><div class="eyebrow">03　／　回放驗證</div><h2 id="roundTitle">27 輪飛天螺旋斬</h2></div>
+      <p>每輪都從「飛天螺旋斬」首次出現的時間起算。點時間播放，或選「三格對照」比較出招前、出招時與 3 秒後的精華。</p></div>
+    <div id="distribution" aria-label="27 輪中 6 輪三色、14 輪兩色、7 輪一色"></div>
+    <p class="note">3 秒後，21 輪還缺至少一色，其中 13 輪缺紅。這個時間點也可能包含後續動作帶回的精華。</p>
+    <div id="filters" role="group" aria-label="依 3 秒後的精華篩選"></div>
+    <div id="shown" role="status"></div>
+    <div id="index"></div>
+    <a class="inner" href="#rounds">回到篩選 ↑</a>
+  </section>
+  <section id="source" aria-labelledby="sourceTitle">
+    <div class="heading"><div><div class="eyebrow">04　／　資料範圍</div><h2 id="sourceTitle">怎麼讀這份紀錄</h2></div>
+    <a class="play" href="https://www.youtube.com/watch?v=xkH4YMHOGxg&amp;t=0s" target="_blank" rel="noopener noreferrer">▶　從頭看原片 ↗</a></div>
+    <div class="reading">
+      <article><h3>只看ピエタ這一場</h3><p>《飛昇》公開測試版，畫面標示 Beta Ver.1.110.00.00。觀察對象是ピエタ發表的炎王龍操蟲棍單人 TA。遊戲為 CAPCOM 作品，本站是非官方的獨立實戰筆記。</p><p>以原片中央的日文招名辨識動作，文中使用繁中對照。沒有從操作提示推測玩家按鍵。</p></article>
+      <article><h3>影片時間與任務時間</h3><p>原片 00:13 至 06:57 每半秒取樣，合計 809 格。畫格和標記時間的最大量測差約 0.12 秒。</p><p>點 ▶ 會另開 YouTube 原片，可能先有廣告。半秒時間從前一個整秒起播。圖表顯示獵人當時持有的精華。</p></article>
+      <article><h3>一次出招怎麼算</h3><p>中央同名連續顯示合併為一輪。06:39 的螺旋斬視為 06:36 那一輪延續。每輪往前看 0.5 或 1 秒，皆見強化急襲斬與三色亮齊。</p><p>取樣可能漏掉短動作。次數只描述這一場，無法據此推算固定回收率、傷害效率或增威延長秒數。</p></article>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>ピエタ　／　Teostra Insect Glaive solo TA</span><a href="#top">回到頁首 ↑</a></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle">
+  <div class="line viewerBar"><h2 id="viewerTitle"></h2><button id="close" autofocus>關閉 ×</button></div>
+  <div id="viewBody"></div>
+</dialog>
+
+<script>
+const lessons = [["三色怎麼花", "同樣一招，兩次回收不同", 35.5, "先看左上方的三個菱形。第一次螺旋斬後，三色很快亮齊。第二次他迎著吐息出招，落下時還缺紅色。", "把影片停在 00:40。哪一格還空著？", "看 1 號紅格。00:40.5 能看到白、橙，下一段就追這一格怎麼補回來。", [[27.5, "強化急襲斬", "紅、白、橙都亮著。先記住這個起手畫面。", "123"], [30, "飛天螺旋斬", "第一輪螺旋斬的招名出現，獵人的三個菱形一起熄滅。", ""], [33, "三色亮齊", "從招名首見算起 3 秒，三個菱形都亮了，可以再觀察下一輪起手。", "123"], [35.5, "強化急襲斬", "炎王龍朝前吐火。獵人在頭側，三色還亮著，中央顯示強化急襲斬。", "123"], [37.5, "飛天螺旋斬", "第二輪又把三色用掉。上一輪回滿，這輪也會一樣嗎？", ""], [40.5, "空中迴避", "白、橙已亮，紅格還空著。趁空中位移，看清落地要補哪一色。", "23"]]], ["開場取色", "先看獵蟲，再看獵人", 20, "左上方有兩組圖示。左邊的小圖顯示獵蟲帶著什麼，右邊的三個菱形才是獵人目前擁有的精華。", "獵蟲拿到三色，獵人也立刻有三色嗎？", "00:20 左邊有三色，右邊全暗。召回之後，00:22.5 才看見三個菱形一起亮。", [[20, "操蟲・採取精華", "獵蟲已帶紅、白、橙，獵人三個菱形都還沒亮。", ""], [21, "操蟲・召回", "中央顯示「操虫【虫寄せ】」。獵蟲仍攜帶著三色。", ""], [22.5, "增威相殺大車輪", "獵人三色同時亮起，下方增威弧線轉橙。這次大車輪起手時已經有三色。", "123"], [24.5, "獵蟲連斬", "中央換成「猟虫連斬」。這是片中第一組大車輪接獵蟲連斬。", "123"], [27.5, "強化急襲斬", "三個菱形都亮，進入第一輪螺旋斬前的地面攻擊。", "123"], [30, "飛天螺旋斬", "三格同時熄滅。回到第一段就能對照兩輪回收的差異。", ""]]], ["缺紅怎麼補", "移動中，等紅格亮起", 44.5, "第二輪只回到白、橙。沿著集中轉翔突刺、移動斬、移動連斬往下看，找出紅色從獵蟲回到獵人的時點。", "00:47 可以把獵人身上的精華記成三色嗎？", "還早。00:47 獵蟲帶著三色，獵人仍是白橙。紅格在 00:48.5 才清楚亮起。", [[44.5, "集中轉翔突刺", "中央顯示「集中転翔突き」。獵人身上仍只有白、橙。", "23"], [47, "獵蟲帶回三色", "獵蟲旁有 1、3、2，獵人的 1 號紅格還是空的。", "23"], [48.5, "移動斬", "獵人的紅格閃亮。這時再把三色記為已到手。", "123"], [49, "移動連斬", "腳下仍在移動，中央招名換成「移動連斬」，三格維持點亮。", "123"], [49.5, "強化急襲斬", "從紅格亮起到這個取樣只過了 1 秒，觀察他怎麼把移動接回攻擊。", "123"], [51.5, "飛天螺旋斬", "三色熄滅。下一段跟著這一輪，看只拿回同色時他怎麼做。", ""]]], ["只回白色", "同色拿三份，還缺兩色", 53.5, "先比較 00:53.5 和 00:54.5。接著他兩度採取、召回，先補橙，再趁移動斬附近取得紅色。", "如果只盯著獵蟲旁邊的數量，會誤判什麼？", "三份都是白色，只點亮 2 號。00:55、00:57.5 可見採取，00:56、00:58.5 可見召回。約 01:00 才看見橙格亮起。", [[53.5, "獵蟲帶三份白色", "左側是三個 2，獵人三格仍暗。先不要把三份精華讀成三種顏色。", ""], [54.5, "只有白格亮", "角色只取得 2 號白色。紅、橙還沒亮。", "2"], [58.5, "第二次召回", "兩次採取與召回後，獵蟲旁已能看到 2、3。", "2"], [60, "橙格亮起", "獵人身上變成白橙，現在只缺 1 號紅色。", "23"], [63.5, "移動斬", "獵蟲帶紅，獵人紅格還暗。接著 01:04.5 可見移動連斬。", "23"], [65.5, "強化急襲斬", "三色亮齊，01:08 再出飛天螺旋斬。這一輪花了更長時間重新取色。", "123"]]], ["保留三色", "急襲斬後，也可以先不接", 83.5, "炎王龍拉開距離。第一記強化急襲斬後，獵人仍保留三色，重新貼近才打出下一記起手。", "右上出現「飛天翔突」，能算他用了這一招嗎？", "右上列的是可接招式。這裡中央先後顯示兩次強化急襲斬，再出現飛天螺旋斬。全段取樣都沒有足夠的中央招名證據確認飛天翔突。", [[83.5, "第一次強化急襲斬", "播放原片看右上，能同時看到飛天翔突和飛天螺旋斬的選項。中央仍是強化急襲斬。", "123"], [85.5, "目標拉開", "中央招名已退去，三色都還亮。這段能看出強化急襲斬後沒有立刻消耗三色。", "123"], [87.5, "第二次強化急襲斬", "再靠近後又見相同起手，三格仍亮。", "123"], [90, "飛天螺旋斬", "這次才看見中央螺旋斬字樣與三格一起熄滅。", ""], [93, "移動連斬", "3 秒後已回滿三色，中央招名是移動連斬。", "123"]]], ["倒地補色", "倒地時用大車輪接連斬", 149.5, "開場那次大車輪出手時已有三色。這裡炎王龍先倒地，獵人只有白色，隨後靠近倒地位置完成下一輪取色。", "這次三色在獵蟲連斬的哪個階段回來？", "02:32.5 先看見獵蟲帶著橙紅白，02:33 獵人三色亮齊，半秒後已是強化急襲斬。大車輪招名本身不能證明相殺成功。", [[149, "倒地時只剩白色", "炎王龍已在地上，獵人只有 2 號白格亮著。先認目標狀態，再看招名。", "2"], [149.5, "增威相殺大車輪", "中央出現大車輪，下方弧形量表從藍轉橙。", "2"], [151, "獵蟲連斬", "貼著倒地的炎王龍打出獵蟲連斬，這格獵人仍只有白色。", "2"], [152.5, "獵蟲集齊三色", "獵蟲旁讀到 3、1、2。右側獵人的紅格與橙格尚未亮。", "2"], [153, "獵人三色亮齊", "紅、橙兩格亮起，獵蟲旁的攜帶圖示清空。", "123"], [153.5, "強化急襲斬", "三色到手後接強化急襲斬，02:36 又出飛天螺旋斬。", "123"]]], ["大車輪變化", "大車輪後還有另一條路", 160, "把這段和上一段連著看。上一輪螺旋斬之後，底部的橙弧還在，中央又出現大車輪，後面接的招卻變了。", "片中五次大車輪，哪一次沒看到接獵蟲連斬？", "02:40 這一次。02:42 的中央招名是集中轉翔突刺。其餘四組可從下方「大車輪之後」的時間連結逐組複查。", [[156, "飛天螺旋斬", "上一段強化急襲斬後，獵人的三色一起熄滅。", ""], [159, "獵人只有紅色", "固定看 3 秒後這一格，紅亮，白、橙未亮。獵蟲另帶著白色。", "1"], [160, "增威相殺大車輪", "底部仍有橙弧，又見大車輪。獵人此時已是紅、白兩色。", "12"], [162, "集中轉翔突刺", "中央換成「集中転翔突き」。這組取樣沒有看到獵蟲連斬。", "12"], [164.5, "傷口破壞", "右側可見傷口破壞訊息，底部弧線閃綠。獵蟲已帶著三色。", "12"], [166, "三色亮齊", "橙格補上，獵人再次持有三色。", "123"]]], ["空中落點", "在空中讀色，落地再接招", 209.5, "同樣從螺旋斬升空，03:29 看得到強化跳躍斬，04:33 則是一般跳躍斬。先認中央招名，再回頭比左上精華。", "每輪螺旋斬之後都固定接強化跳躍斬嗎？", "這兩輪就不同。03:29 已亮三色，接強化跳躍斬。04:33.5 三格仍暗，中央顯示一般跳躍斬。這是本片觀察，不能直接推成招式條件。", [[206, "飛天螺旋斬", "三格熄滅。留意角色升空後和炎王龍的位置關係。", ""], [209, "空中迴避", "空中移動時三色閃亮。這一輪在 3 秒觀察點已回滿。", "123"], [209.5, "強化跳躍斬", "中央是「強化ジャンプ斬り」。獵人正在炎王龍身側上方。", "123"], [210.5, "移動連斬", "中央改成地面的移動連斬。把落點和追擊一起看。", "123"], [271, "對照另一輪螺旋斬", "時間跳到 04:31，另一輪三色熄滅。這次還能看到相同的空中招嗎？", ""], [273.5, "一般跳躍斬", "中央是「ジャンプ斬り」，沒有強化二字。04:34.5 身上只看到白色。", ""]]], ["破傷先後", "三色亮齊，比破傷提示早", 262.5, "螺旋斬升空後接集中轉翔突刺。把獵人三色亮起和右側傷口破壞提示分開記，就不會把同一段裡的事都算成一個效果。", "這一輪可以說是 04:25 的破傷讓三色補滿嗎？", "04:23 三色已亮，畫面上的傷口破壞提示到 04:25 才出現。只靠這組畫面，無法把先前的補滿歸因於後來的提示。", [[260, "飛天螺旋斬", "獵人三格清空，角色開始升空。", ""], [262.5, "空中集中轉翔突刺", "中央顯示集中轉翔突刺，獵蟲攜帶精華，獵人三格還暗。", ""], [263, "三色先亮", "中央招名還在。左上獵人的三格都已經亮起。", "123"], [265, "傷口破壞提示", "看右側的「傷口破壊」。這格仍是三色，和第一次亮齊相差約 2 秒。", "123"], [271, "再出螺旋斬", "下一次螺旋斬出現。這一輪的空中後續可回上一段對照。", ""]]], ["增威量表", "螺旋斬中，底部量表也會變", 327, "這段請盯著下方。螺旋斬的中央招名持續顯示，底部藍色存量少一格、弧線轉橙，獵人的精華稍後才回來。", "量表從藍轉橙，就能把這輪記成大車輪嗎？", "05:27 和 05:27.5 的中央都還是飛天螺旋斬。畫面能確認量表變化，無法從中還原按法或增威延長秒數。", [[326.5, "飛天螺旋斬", "左上獵人三格熄滅。底部增威量表仍是藍色。", ""], [327, "底部仍有一格", "中央仍顯示飛天螺旋斬。下方是一格亮起的存量和藍色弧線。", ""], [327.5, "弧線轉橙", "下方一格熄滅，弧線轉橙。中央招名沒有換成大車輪。", ""], [329.5, "空中迴避", "白、橙回來，仍缺紅。可和 00:40.5 同樣是空中迴避的畫面並看。", "23"], [332.5, "強化急襲斬", "05:30.5 先出現移動連斬，到這裡獵人三色已亮。", "123"], [343.5, "另一處綠色閃光", "跳看 05:43.5。中央為集中轉翔突刺，右側出現破傷提示，底部弧線閃綠。", "23"]]], ["騎乘收尾", "騎乘結束，重新貼回地面", 369.5, "收尾前有一段主動跳躍。把它和螺旋斬帶起的騰空分開看，再沿著騎乘、傷口破壞和重新接近的順序回放。", "從騎乘回到地面後，第一個看清楚的攻擊招名是什麼？", "06:30 是飛身躍入斬。接著 06:31 移動斬、06:31.5 移動連斬、06:32.5 強化二段斬，才接到最後一組急襲與螺旋。", [[368, "跳躍", "中央明列「跳躍」。此處能把主動起跳和螺旋斬造成的騰空分開。", "123"], [369.5, "強化跳躍突進斬", "中央出現「強化ジャンプ突進斬り」，角色貼近炎王龍。", "123"], [370.5, "轉入騎乘", "右上操作提示變成騎乘介面。這一段要連著影片看位置變化。", "123"], [387.5, "騎乘尾聲", "畫面出現大傷害數字與傷口破壞提示，接著炎王龍倒下。", "123"], [390, "飛身躍入斬", "重新接近目標。接下來有移動斬和移動連斬，沒有直接跳到螺旋斬。", "123"], [392.5, "強化二段斬", "獵人三色仍在。緊接著就是最後的強化急襲斬與飛天螺旋斬。", "123"]]], ["最後一輪", "同一輪螺旋斬，只計一次", 396, "收尾時討伐提示蓋過中央字樣。對照提示前後的畫面，沒有看到新一輪三色起手，因此把短暫消失又出現的招名合併。", "影片 06:39 的飛天螺旋斬要算第 28 輪嗎？", "不另計。06:36 已見螺旋斬，06:38 出現討伐完成，06:38.5 中央短暫空白。06:39 視為同一輪延續。", [[395, "強化急襲斬", "獵人三色都亮著。這是最後一輪可以比對的起手。", "123"], [396, "第 27 輪螺旋斬", "螺旋斬招名首次出現，三格熄滅。", ""], [398, "討伐完成", "右側任務狀態改變，中央仍看得到螺旋斬。", ""], [398.5, "招名短暫消失", "中央暫時沒有招名，未看到新一輪三色和強化急襲斬。", ""], [399, "同一輪招名再現", "看得到白橙回來，中央螺旋斬字樣又出現。這一格仍屬於第 27 輪。", "23"], [417, "任務結算", "結算顯示 06′36″45。這是遊戲內任務時間，影片時間則是 06:57。", "x"]]]];
+const rounds = [[29.5, 30, 33, "123"], [37.0, 37.5, 40.5, "23"], [51.0, 51.5, 54.5, "2"], [67, 68, 71, "12"], [89.5, 90, 93, "123"], [100, 101, 104, "123"], [110, 111, 114, "12"], [121.5, 122.5, 125.5, "23"], [135.0, 135.5, 138.5, "2"], [145.5, 146, 149, "2"], [155.5, 156, 159, "1"], [169.5, 170, 173, "13"], [178.0, 178.5, 181.5, "23"], [187.5, 188.5, 191.5, "1"], [197.5, 198, 201, "123"], [205.5, 206, 209, "123"], [230.0, 230.5, 233.5, "13"], [248.5, 249, 252, "12"], [259.5, 260, 263, "123"], [270, 271, 274, "2"], [300.5, 301, 304, "23"], [313, 314, 317, "2"], [326.0, 326.5, 329.5, "23"], [338.0, 338.5, 341.5, "23"], [348.5, 349, 352, "23"], [360.5, 361.5, 364.5, "12"], [395.5, 396, 399, "23"]];
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+const stamp=t=>pad(Math.floor(t/60))+":"+pad(Math.floor(t%60))+(t%1?".5":"");
+const url=t=>"https://www.youtube.com/watch?v=xkH4YMHOGxg&t="+Math.floor(t)+"s";
+const colors=c=>[..."紅白橙"].filter((_,i)=>c.includes(String(i+1))).join("") || (c==="x"?"任務結算":"三格皆暗");
+function link(t,label,text="▶ "+stamp(t)){
+  return '<a class="time" href="'+url(t)+'" target="_blank" rel="noopener noreferrer" aria-label="從 '+stamp(Math.floor(t))+' 播放原片，'+label+'，另開分頁">'+text+'</a>';
+}
+function meter(c,small=false){
+  return [..."紅白橙"].map((label,i)=>{
+    const on=c.includes(String(i+1)), style=(on?" on":"")+" c"+(i+1);
+    return small?'<span class="mini'+style+'">'+(on?label:"–")+'</span>':
+      '<div class="sq'+style+'"><b>'+label+'</b><small>'+(c==="x"?"結算":on?"持有":"未持有")+'</small></div>';
+  }).join("");
+}
+function replaceFragment(hash){
+  if(location.hash!==hash)history.replaceState(null,"",hash);
+}
+let lesson=0,current=0;
+const key=()=>"#step-"+(lesson+1)+"-"+(current+1);
+$("chapters").innerHTML=lessons.map(([short,,,,,,steps],i)=>
+  '<button class="topic" data-chapter="'+i+'"><span class="ordinal">'+pad(i+1)+'</span><b>'+short+'<time>'+stamp(steps[0][0])+' – '+stamp(steps.at(-1)[0])+'</time></b></button>').join("");
+function showStep(i,update=true){
+  const steps=lessons[lesson][6];
+  current=i;
+  const [t,name,note,c]=steps[i];
+  $("progress").textContent=stamp(t)+"　／　第 "+(i+1)+" 步";
+  $("state").textContent=c==="x"?"任務結算":"獵人持有 "+c.length+" 色";
+  $("caption").textContent=name;
+  $("extracts").innerHTML=meter(c);
+  $("observation").textContent=note;
+  $("watch").href=url(t);
+  $("watch").textContent="▶ 從 "+stamp(Math.floor(t))+" 播放原片 ↗";
+  $("prevStep").disabled=i===0;
+  $("nextStep").disabled=i===steps.length-1;
+  $("notice").textContent="";
+  document.querySelectorAll(".step button").forEach((b,n)=>b.setAttribute("aria-pressed",n===i));
+  if(update)replaceFragment(key());
+}
+function showLesson(i,follow=true,step=0){
+  lesson=i;
+  const [short,title,,what,question,answer,steps]=lessons[i];
+  $("number").textContent=pad(i+1)+" / "+lessons.length+"　"+short;
+  $("back").disabled=i===0;
+  $("forward").disabled=i===lessons.length-1;
+  $("title").textContent=title;
+  $("summary").textContent=what;
+  $("prompt").textContent=question;
+  $("answer").textContent=answer;
+  $("question").open=false;
+  $("steps").innerHTML=steps.map(([sec,label,,c],n)=>
+    '<div class="step"><button data-step="'+n+'" aria-label="'+stamp(sec)+' '+label+'，'+colors(c)+'"><time>'+stamp(sec)+'</time><span class="name">'+label+'</span><span class="miniGroup">'+meter(c,true)+'</span></button>'+link(sec,label,"▶")+'</div>').join("");
+  document.querySelectorAll(".topic").forEach((b,n)=>b.setAttribute("aria-pressed",n===i));
+  showStep(step,follow);
+  if(follow){
+    $("title").focus({preventScroll:true});
+    $("study").scrollIntoView({block:"start"});
+  }
+}
+$("back").onclick=()=>showLesson(lesson-1);
+$("forward").onclick=()=>showLesson(lesson+1);
+$("prevStep").onclick=()=>showStep(current-1);
+$("nextStep").onclick=()=>showStep(current+1);
+$("steps").onclick=e=>{
+  const b=e.target.closest("[data-step]");
+  if(!b)return;
+  showStep(Number(b.dataset.step));
+  if(e.detail>0 && matchMedia("(max-width:62rem)").matches)$("detail").scrollIntoView({block:"nearest"});
+};
+$("copy").onclick=async()=>{
+  const fragment=key();
+  replaceFragment(fragment);
+  if(location.protocol==="file:"){
+    $("notice").textContent="這是本機預覽。網站上線後，可在網址最後加上 "+fragment+" 分享這一步。";
+    return;
+  }
+  try{
+    await navigator.clipboard.writeText(location.href);
+    $("notice").textContent="已複製這一步的網址。";
+  }catch{
+    $("notice").textContent="請複製瀏覽器網址列中的網址，已包含這一步。";
+  }
+};
+document.querySelectorAll("[data-chapter]").forEach(b=>b.onclick=()=>showLesson(Number(b.dataset.chapter)));
+[["exampleLeft",53.5,"同色三份"],["exampleTitle",83.5,"兩個派生選項"],["exampleBoost",327.5,"量表轉橙"]].forEach(([id,t,tip])=>{
+  $(id).innerHTML='<b>'+tip+'</b>'+link(t,tip);
+});
+const wheels=[[22.5,24.5,"123","123"],[149.5,151,"2","2"],[160,162,"12","12"],[237.5,239,"13","13"],[290.5,292,"2","2"]];
+const wheelName=t=>t===160?"集中轉翔突刺":"獵蟲連斬";
+$("wheel").innerHTML=wheels.map(([t,t2],i)=>
+  '<div class="pair '+(t===160?'change':'')+'">'+link(t,"增威相殺大車輪")+' → '+link(t2,wheelName(t))+'<span>'+wheelName(t)+'</span><button aria-haspopup="dialog" data-wheel="'+i+'" aria-label="對照 '+stamp(t)+' 起的兩次精華狀態">對照精華 ↗</button></div>').join("");
+const air=[["空中迴避示例",40,209,329.5],["強化跳躍斬",103.5,209.5],["一般跳躍斬",273.5],["集中轉翔突刺",44.5,162,262.5,341.5],["跳躍與騎乘",368,369.5,370.5]];
+$("air").innerHTML=air.map(([name,...times])=>'<div class="moveLine"><b>'+name+'</b>'+times.map(t=>link(t,name)).join("")+'</div>').join("");
+const filters=[["全部",()=>true],["三色",c=>c.length===3],["兩色",c=>c.length===2],["一色",c=>c.length===1],["缺紅",c=>!c.includes("1")],["只回白色",c=>c==="2"]];
+const counts=filters.map(([,test])=>rounds.filter(r=>test(r[3])).length);
+$("distribution").innerHTML=filters.slice(1,4).map(([label],i)=>'<div style="flex:'+counts[i+1]+'">'+label+' '+counts[i+1]+'</div>').join("");
+$("filters").innerHTML=filters.map(([label],i)=>'<button data-filter="'+i+'">'+label+' '+counts[i]+'</button>').join("");
+function list(n){
+  $("filters").querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",i===n));
+  $("shown").textContent="共 "+counts[n]+" 輪　／　時間為螺旋斬首見，顏色為 3 秒後";
+  $("index").innerHTML=rounds.map(([,t,,c],i)=>{
+    if(!filters[n][1](c))return "";
+    const swatches=["1","2","3"].map(k=>'<i class="'+(c.includes(k)?"on c"+k:"")+'"></i>').join("");
+    return '<div class="record"><span class="ordinal">'+pad(i+1)+'</span>'+link(t,"第 "+(i+1)+" 輪飛天螺旋斬")+
+      '<span class="swatches" aria-hidden="true">'+swatches+'</span>'+
+      '<span class="state">'+colors(c)+'</span><button class="small" aria-label="第 '+(i+1)+' 輪三格對照" aria-haspopup="dialog" data-round="'+i+'">三格對照</button></div>';
+  }).join("");
+}
+$("filters").onclick=e=>{if(e.target.hasAttribute("data-filter"))list(Number(e.target.dataset.filter));};
+list(0);
+const viewer=$("viewer");
+function compare(title,samples,note){
+  $("viewerTitle").textContent=title;
+  $("viewBody").innerHTML='<div class="three">'+samples.map(([t,name,c])=>
+    '<div><h3>'+stamp(t)+'</h3><b>'+name+'</b><div class="states">'+meter(c)+'</div>'+link(t,name,"▶ 從 "+stamp(Math.floor(t))+" 播放 ↗")+'</div>').join("")+'</div><p>'+note+'</p>';
+  viewer.showModal();
+  $("close").focus({preventScroll:true});
+  viewer.scrollTop=0;
+}
+$("close").onclick=()=>viewer.close();
+$("index").onclick=e=>{
+  if(!e.target.hasAttribute("data-round"))return;
+  const i=Number(e.target.dataset.round);
+  const [pre,t,post,c]=rounds[i];
+  compare("第 "+(i+1)+" 輪　／　精華變化",[
+    [pre,"出招前・強化急襲斬","123"],
+    [t,"首見・飛天螺旋斬",""],
+    [post,"3 秒後・"+colors(c),c]
+  ],"第一個觀察點比螺旋斬早 "+(t-pre)+" 秒。"+(i===26?"最後一格是討伐後同一輪招名的延續。":"3 秒後的精華也可能來自後續動作。"));
+};
+$("wheel").onclick=e=>{
+  if(!e.target.hasAttribute("data-wheel"))return;
+  const [t,to,c,d]=wheels[Number(e.target.dataset.wheel)];
+  compare("大車輪與下一招",[[t,"增威相殺大車輪",c],[to,wheelName(t),d]],
+    "這兩格記的是各招招名出現時，獵人已持有的顏色。獵蟲採到的精華可能稍後才交給獵人。");
+};
+function fromLink(){
+  const match=/^#step-([1-9]\d?)-([1-9])$/.exec(location.hash);
+  if(!match)return;
+  const a=Number(match[1])-1,b=Number(match[2])-1;
+  if(!lessons[a]?.[6]?.[b])return;
+  showLesson(a,false,b);
+  requestAnimationFrame(()=>$(matchMedia("(max-width:62rem)").matches?"detail":"study").scrollIntoView({block:"start"}));
+}
+showLesson(0,false,3);
+fromLink();
+addEventListener("hashchange",fromLink);
+
+
+</script>
+</body>
+</html>
